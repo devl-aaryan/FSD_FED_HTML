@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add numbers</title>
+</head>
+<h2>
+    TWO NUMBERS ADDITION
+</h2>
+<body>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <br/>
+    <br/>
+    <input type="number" id="num2" placeholder="Enter second number">
+    <h3 id="result"> </h3>
+    <button onclick="addNumbers()">Add</button>
+    <button onclick="subNumbers()">Subtract</button>
+    <button onclick="Multiply()">Multiply</button>
+    <button onclick="Divide()">Divide</button>
+
+    <script>
+     function addNumbers(){
+         let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let sum = a + b;
+        document.getElementById("result").innerHTML = "Sum: " + sum;
+     }  
+     function subNumbers(){
+         let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let diff = a - b;
+        document.getElementById("result").innerHTML = "Difference: " + diff;
+     }  
+     function Multiply(){
+         let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let product = a * b;
+        document.getElementById("result").innerHTML = "Product: " + product;
+     }  
+     function Divide(){
+         let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let quotient = a / b;
+        document.getElementById("result").innerHTML = "Quotient: " + quotient;
+     }  
+    </script>
+</body>
+</html>
