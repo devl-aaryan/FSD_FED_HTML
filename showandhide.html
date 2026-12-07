@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show and Hide</title>
+</head>
+<body>
+    <h2> Welcome to html and javascript </h2>
+    <p id="text"> This is a simple example of how to show and hide elements using JavaScript. Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae quae, numquam quibusdam vitae voluptatum eveniet dolorum incidunt aliquam obcaecati impedit odit voluptates assumenda ipsum ad vero praesentium doloribus iste explicabo a repellat porro laboriosam? Necessitatibus explicabo incidunt veritatis voluptatibus, sunt doloribus minus cum est nesciunt nulla, maxime aut asperiores! Debitis! </p>
+    <button onclick="showText()"> SHOW</button>
+    <button onclick="hideText()"> HIDE</button>
+    <script>
+        function showText(){
+            document.getElementById("text").style.display = "block";
+        }
+    
+        function hideText(){
+            document.getElementById("text").style.display = "none";
+        }
+    </script>
+</body>
+</html>
